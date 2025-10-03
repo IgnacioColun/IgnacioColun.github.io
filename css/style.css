@@ -114,6 +114,32 @@ section h2 {
   color: var(--color-primario);
 }
 
+#escrituras {
+  background-color: #0d1117;
+  border-top: ´1px solid #30363d;
+}
+
+#escrituras h2 {
+  color: #58a6ff;
+}
+
+#escrituras h3 {
+  color: #58a6ff;
+}
+
+#escrituras p {
+  color: #e6edf3;
+}
+
+.libro-img {
+  max-width: 250px;   
+  height: auto;
+}
+
+.texto-justificado {
+  text-align: justify;
+}
+
 .card {
   background-color: var(--color-secundario);
   border: none;
